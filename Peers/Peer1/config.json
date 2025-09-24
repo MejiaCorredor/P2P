@@ -1,0 +1,9 @@
+{
+    "user": "peer1",
+    "password": "peer11",
+    "ip": "127.0.0.1",
+    "port": 5001,
+    "api_url": "http://localhost:5000",
+    "files_path": "files/",
+    "files_path_download": "files/"
+}
